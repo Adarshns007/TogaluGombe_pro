@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Sita: lotus crown + flowing dress -->
+    <path android:fillColor="#E8B852" android:pathData="M100,15 C108,15 113,22 113,30 C108,28 100,25 100,25 C100,25 92,28 87,30 C87,22 92,15 100,15 Z"/>
+    <path android:fillColor="#E8B852" android:pathData="M100,30 C115,30 125,45 125,60 C125,72 115,82 100,82 C85,82 75,72 75,60 C75,45 85,30 100,30 Z"/>
+    <path android:fillColor="#E8B852" android:pathData="M70,82 L130,82 L150,180 L50,180 Z"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,55 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,55 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M80,110 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,110 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M120,110 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M85,140 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M115,140 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,160 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

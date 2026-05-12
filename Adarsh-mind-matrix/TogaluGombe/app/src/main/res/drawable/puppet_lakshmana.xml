@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Lakshmana: warrior with raised bow -->
+    <path android:fillColor="#E8B852" android:pathData="M100,20 C113,20 123,32 123,46 C123,57 117,65 112,71 L116,82 C136,88 150,105 150,128 L150,180 L50,180 L50,128 C50,105 64,88 84,82 L88,71 C83,65 77,57 77,46 C77,32 87,20 100,20 Z"/>
+    <path android:fillColor="#E36C2A" android:strokeWidth="3" android:strokeColor="#E36C2A" android:pathData="M165,80 Q175,130 165,180"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,40 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,40 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M85,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M115,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,150 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

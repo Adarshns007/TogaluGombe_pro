@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shadow theatre palette: deep midnight + warm lamp glow -->
+    <color name="brand_amber">#FFC56A33</color>
+    <color name="brand_amber_dark">#FF8E3F1B</color>
+    <color name="brand_gold">#FFE0A458</color>
+    <color name="brand_ivory">#FFF7ECD7</color>
+
+    <color name="bg_midnight">#FF0E0B14</color>
+    <color name="bg_charcoal">#FF1A1622</color>
+    <color name="bg_surface">#FF221C2D</color>
+
+    <color name="text_primary_dark">#FFF7ECD7</color>
+    <color name="text_secondary_dark">#FFB8A88E</color>
+
+    <color name="error_red">#FFCF6679</color>
+</resources>

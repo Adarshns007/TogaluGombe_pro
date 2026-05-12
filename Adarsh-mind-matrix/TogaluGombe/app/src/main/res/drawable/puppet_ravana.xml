@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Ravana: ten-headed silhouette (stylised triple crown) -->
+    <path android:fillColor="#A8842F" android:pathData="M60,30 L70,12 L80,30 L90,12 L100,30 L110,12 L120,30 L130,12 L140,30 L140,55 L60,55 Z"/>
+    <path android:fillColor="#E8B852" android:pathData="M100,55 C120,55 135,72 135,90 C135,105 125,118 115,124 L120,138 C145,144 160,165 160,185 L40,185 L40,165 C40,144 55,128 80,124 L85,118 C75,112 65,100 65,85 C65,68 80,55 100,55 Z"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,85 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,85 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M85,150 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M115,150 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,170 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

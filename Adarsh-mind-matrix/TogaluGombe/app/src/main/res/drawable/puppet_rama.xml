@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Rama: bow + halo + crown -->
+    <path android:fillColor="#E8B852" android:pathData="M100,12 m -8,0 a 8,8 0 1,0 16,0 a 8,8 0 1,0 -16,0"/>
+    <path android:fillColor="#E8B852" android:pathData="M85,28 L115,28 L120,40 L80,40 Z"/>
+    <path android:fillColor="#E8B852" android:pathData="M100,40 C115,40 125,55 125,70 C125,80 120,87 115,93 L120,105 C140,110 155,125 155,150 L155,180 L45,180 L45,150 C45,125 60,110 80,105 L85,93 C80,87 75,80 75,70 C75,55 85,40 100,40 Z"/>
+    <path android:fillColor="#E36C2A" android:strokeWidth="3" android:strokeColor="#E36C2A" android:pathData="M30,90 Q15,130 30,170"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,62 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,62 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M85,130 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M115,130 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,150 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

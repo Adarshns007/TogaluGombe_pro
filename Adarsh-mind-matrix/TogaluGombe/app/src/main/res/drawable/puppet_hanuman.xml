@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Hanuman: monkey form, mace, raised tail -->
+    <path android:fillColor="#E36C2A" android:pathData="M100,18 C115,18 128,30 128,46 C128,58 122,66 116,72 L120,82 C140,88 155,105 155,130 L155,180 L45,180 L45,130 C45,105 60,88 80,82 L84,72 C78,66 72,58 72,46 C72,30 85,18 100,18 Z"/>
+    <path android:fillColor="#E36C2A" android:pathData="M155,150 C170,140 175,120 165,105 C175,115 180,135 170,150 Z"/>
+    <path android:fillColor="#E8B852" android:pathData="M40,100 L52,95 L52,160 L40,165 Z"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,42 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,42 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M85,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M115,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,140 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M75,160 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M125,160 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

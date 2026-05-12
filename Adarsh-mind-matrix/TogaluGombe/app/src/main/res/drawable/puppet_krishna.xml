@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Krishna: peacock feather + flute -->
+    <path android:fillColor="#E8B852" android:pathData="M100,18 C113,18 123,30 123,44 C123,55 117,63 112,69 L116,80 C136,86 150,103 150,126 L150,178 L50,178 L50,126 C50,103 64,86 84,80 L88,69 C83,63 77,55 77,44 C77,30 87,18 100,18 Z"/>
+    <path android:fillColor="#E36C2A" android:pathData="M88,15 Q100,2 112,15 L100,22 Z"/>
+    <path android:fillColor="#A8842F" android:pathData="M120,90 L160,75 L160,82 L122,98 Z"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,40 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,40 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M85,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M115,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,148 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

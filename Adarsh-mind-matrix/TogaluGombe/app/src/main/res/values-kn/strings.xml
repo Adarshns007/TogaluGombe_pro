@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kannada localization (PDF success criterion: "The UI must be available in Kannada.") -->
+<resources>
+    <string name="app_name">ತೊಗಲು ಗೊಂಬೆ</string>
+    <string name="tagline">ಡಿಜಿಟಲ್ ನೆರಳು ರಂಗಭೂಮಿಯ ಸಂಗಾತಿ</string>
+
+    <string name="home_title">ತೊಗಲು ಗೊಂಬೆ</string>
+    <string name="home_subtitle">ಕರ್ನಾಟಕದ ನೆರಳು ಬೊಂಬೆಯಾಟಕ್ಕೊಂದು ಡಿಜಿಟಲ್ ಸಂಗಾತಿ</string>
+    <string name="menu_live_assist">ಲೈವ್ ಅಸಿಸ್ಟ್</string>
+    <string name="menu_puppet_gallery">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
+    <string name="menu_artist_connect">ಕಲಾವಿದರ ಸಂಪರ್ಕ</string>
+    <string name="menu_history_feed">ಚರಿತ್ರೆ ಫೀಡ್</string>
+    <string name="menu_live_assist_sub">ಸಂವಾದಾತ್ಮಕ ಕಥೆ ಹೇಳುವಿಕೆ</string>
+    <string name="menu_puppet_gallery_sub">ಡಿಜಿಟಲ್ ಮ್ಯೂಸಿಯಂ</string>
+    <string name="menu_artist_connect_sub">ಕಾರ್ಯಾಗಾರಗಳು ಮತ್ತು ಅಂಗಡಿ</string>
+    <string name="menu_history_feed_sub">ಕಲೆಯ ಪರಂಪರೆ</string>
+    <string name="menu_settings">ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+
+    <string name="live_assist_title">ಲೈವ್ ಅಸಿಸ್ಟ್</string>
+    <string name="select_play">ನಾಟಕ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="scene_of">ದೃಶ್ಯ %1$d / %2$d</string>
+    <string name="swipe_hint">ದೃಶ್ಯಗಳನ್ನು ಬದಲಾಯಿಸಲು ಎಡ ಅಥವಾ ಬಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="play_music">ಹಿನ್ನೆಲೆ ಸಂಗೀತ ಚಲಾಯಿಸಿ</string>
+    <string name="pause_music">ಸಂಗೀತ ತಡೆ</string>
+    <string name="prev_scene">ಹಿಂದಿನ</string>
+    <string name="next_scene">ಮುಂದಿನ</string>
+
+    <string name="gallery_title">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
+    <string name="puppet_scan_hint">ಯಾವುದೇ ಗೊಂಬೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ ಹೆಚ್ಚಿನ ಮಾಹಿತಿ ಪಡೆಯಿರಿ</string>
+    <string name="powers">ಶಕ್ತಿಗಳು</string>
+    <string name="symbolism">ಸಂಕೇತ</string>
+    <string name="appears_in">ಕಾಣಿಸಿಕೊಳ್ಳುವ ನಾಟಕ</string>
+    <string name="zoom_hint">ರಂಧ್ರಗಳನ್ನು ನೋಡಲು ಪಿಂಚ್ ಮಾಡಿ ಜೂಮ್ ಮಾಡಿ</string>
+
+    <string name="artist_connect_title">ಕಲಾವಿದರ ಸಂಪರ್ಕ</string>
+    <string name="tab_workshops">ಕಾರ್ಯಾಗಾರಗಳು</string>
+    <string name="tab_shop">ಅಂಗಡಿ</string>
+    <string name="tab_my_bookings">ನನ್ನ ಬುಕಿಂಗ್‌ಗಳು</string>
+    <string name="book_now">ಈಗಲೇ ಬುಕ್ ಮಾಡಿ</string>
+    <string name="buy_now">ಈಗಲೇ ಖರೀದಿಸಿ</string>
+    <string name="your_name">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="phone_number">ದೂರವಾಣಿ ಸಂಖ್ಯೆ</string>
+    <string name="quantity">ಪ್ರಮಾಣ</string>
+    <string name="confirm">ದೃಢೀಕರಿಸಿ</string>
+    <string name="cancel">ರದ್ದು</string>
+    <string name="booking_success">ಬುಕಿಂಗ್ ಯಶಸ್ವಿ!</string>
+    <string name="no_bookings">ನಿಮಗೆ ಯಾವುದೇ ಬುಕಿಂಗ್ ಇಲ್ಲ.</string>
+    <string name="error_name_required">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_phone_required">ದಯವಿಟ್ಟು 10-ಅಂಕಿಯ ದೂರವಾಣಿ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ</string>
+
+    <string name="history_feed_title">ಚರಿತ್ರೆ ಫೀಡ್</string>
+    <string name="history_feed_subtitle">ಚರ್ಮದ ಗೊಂಬೆ ತಯಾರಿಕೆಯ ಬಗ್ಗೆ ಸಣ್ಣ ವೀಡಿಯೋಗಳು</string>
+
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="english">English</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="about">ಬಗ್ಗೆ</string>
+    <string name="about_text">ತೊಗಲು ಗೊಂಬೆಯಾಟ ಕರ್ನಾಟಕದ ಅತ್ಯಂತ ಪುರಾತನ ದೃಶ್ಯ ಕಲೆಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಈ ಆಪ್ ಭಾಷೆ ಮತ್ತು ವೇಗದ ಅಂತರವನ್ನು ತೊಡೆಯುವ ಮೂಲಕ ಮುಂದಿನ ಪೀಳಿಗೆಗೆ ಈ ಮಹಾಕಥೆಗಳ ಆನಂದ ತಂದುಕೊಡುತ್ತದೆ.</string>
+</resources>

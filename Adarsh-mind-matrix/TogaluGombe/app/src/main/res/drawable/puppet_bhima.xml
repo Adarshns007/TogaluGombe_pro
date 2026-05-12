@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Bhima: muscular warrior with mace -->
+    <path android:fillColor="#A8842F" android:pathData="M100,15 C115,15 128,30 128,46 C128,58 122,66 116,72 L120,82 C145,88 162,105 162,130 L162,180 L38,180 L38,130 C38,105 55,88 80,82 L84,72 C78,66 72,58 72,46 C72,30 85,15 100,15 Z"/>
+    <path android:fillColor="#E36C2A" android:pathData="M155,170 m -10,0 a 10,10 0 1,0 20,0 a 10,10 0 1,0 -20,0"/>
+    <path android:fillColor="#A8842F" android:pathData="M155,100 L160,170 L150,170 L145,100 Z"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M93,40 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M107,40 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M80,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M120,120 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#0B0B0F" android:pathData="M100,150 m -2,0 a 2,2 0 1,0 4,0 a 2,2 0 1,0 -4,0"/>
+</vector>

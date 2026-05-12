@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Base theme. PDF requires a "Dark Theme to mimic the shadow-theater aesthetic",
+    so we ship a Material3 dark base. The Compose `TogaluGombeTheme` overrides this
+    inside the activity, but we still need a sensible XML base for the splash window.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.TogaluGombe" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_midnight</item>
+        <item name="android:navigationBarColor">@color/bg_midnight</item>
+        <item name="android:windowBackground">@color/bg_midnight</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>
